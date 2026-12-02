@@ -1,0 +1,97 @@
+{
+  "source": {
+    "type": "Penpot selected raster image",
+    "shapeId": "7bf08fcb-2e17-8038-8009-088458d688b5",
+    "width": 1024,
+    "height": 1536
+  },
+  "hero": {
+    "file": "hero-terrace.png",
+    "method": "Built-in image_gen edit: reconstruct original hero photograph without baked text or UI.",
+    "prompt": "Use case: precise-object-edit. Asset type: wide travel website hero background photo. Input image 1 is the edit target: a flattened 1024x1536 website screenshot. Extract and reconstruct ONLY the scenic mountain terrace photograph in its upper hero (roughly y68 to y440), as a clean wide image approximately 3:1. Remove all navigation/header, all Chinese and English text, yellow underline graphics, tiny drawn tree icons, all search controls, white search bar and all other UI. Preserve the source composition and natural photo details: layered blue-green Taiwan mountains and soft pale sky across the left two thirds, overhanging green tree leaves across the upper left and top edge, sunlit wood terrace and a lounge chair with white blanket on the right, small wooden table with cup and white daisy bouquet, warm wood doorframe at far right. Reconstruct the scenery behind removed text and search bar naturally. Keep the right-side chair, table, flowers, mountains and daylight style faithful to the reference. This is a production photo asset to go beneath editable Noto Sans TC web text, not a webpage mockup. No letters, words, logos, watermarks, icons, borders, labels, cards, buttons or search bars in the result. Wide panoramic framing with calm open sky and mountain space at upper-left for the separate HTML heading. Natural photographic texture, not an illustration. Opaque background."
+  },
+  "photos": {
+    "method": "Clean photo regions exported from source image; baked text and controls excluded.",
+    "files": [
+      "stay-hot-spring.jpg",
+      "stay-forest-resort.jpg",
+      "stay-glamping.jpg",
+      "guide-alishan.jpg",
+      "guide-hot-springs.jpg",
+      "guide-east-coast.jpg",
+      "offer-mountains.jpg"
+    ],
+    "regions": [
+      {
+        "file": "stay-hot-spring.jpg",
+        "sourceRegion": {
+          "left": 33,
+          "top": 674,
+          "width": 320,
+          "height": 120
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "stay-forest-resort.jpg",
+        "sourceRegion": {
+          "left": 371,
+          "top": 676,
+          "width": 303,
+          "height": 118
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "stay-glamping.jpg",
+        "sourceRegion": {
+          "left": 690,
+          "top": 673,
+          "width": 304,
+          "height": 121
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "guide-alishan.jpg",
+        "sourceRegion": {
+          "left": 31,
+          "top": 1168,
+          "width": 309,
+          "height": 103
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "guide-hot-springs.jpg",
+        "sourceRegion": {
+          "left": 362,
+          "top": 1168,
+          "width": 305,
+          "height": 103
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "guide-east-coast.jpg",
+        "sourceRegion": {
+          "left": 687,
+          "top": 1168,
+          "width": 307,
+          "height": 103
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      },
+      {
+        "file": "offer-mountains.jpg",
+        "sourceRegion": {
+          "left": 30,
+          "top": 921,
+          "width": 493,
+          "height": 164
+        },
+        "method": "Unmodified photo region exported from the selected Penpot raster image; baked UI overlays excluded."
+      }
+    ]
+  }
+}

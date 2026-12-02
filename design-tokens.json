@@ -1,0 +1,1152 @@
+{
+  "Color": {
+    "color.brand.primary": {
+      "type": "color",
+      "value": "#165631",
+      "description": "搜尋按鈕的森林綠；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.brand.deep": {
+      "type": "color",
+      "value": "#123320",
+      "description": "主視覺標題的深森林綠；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.brand.highlight": {
+      "type": "color",
+      "value": "#3F7632",
+      "description": "主要按鈕漸層的亮綠端；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.brand.dark": {
+      "type": "color",
+      "value": "#134F2D",
+      "description": "主要按鈕漸層的深綠端；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.white": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "description": "頁面與卡片的白色底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.soft": {
+      "type": "color",
+      "value": "#F5F7F2",
+      "description": "分類入口的淡灰綠底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.cream": {
+      "type": "color",
+      "value": "#F9F6E5",
+      "description": "分類入口的米白底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.sage": {
+      "type": "color",
+      "value": "#DFECDB",
+      "description": "AI 推薦區塊的淡鼠尾草綠底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.olive": {
+      "type": "color",
+      "value": "#E2E3BB",
+      "description": "卡片圓形箭頭的淡橄欖綠底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.background.warm": {
+      "type": "color",
+      "value": "#FEF7EF",
+      "description": "優惠橫幅的暖米白底；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.text.primary": {
+      "type": "color",
+      "value": "#000000",
+      "description": "卡片標題的黑色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.text.secondary": {
+      "type": "color",
+      "value": "#4F4F4F",
+      "description": "區塊說明文字的深灰色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.text.muted": {
+      "type": "color",
+      "value": "#777777",
+      "description": "日期與次要說明文字的灰色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.border.subtle": {
+      "type": "color",
+      "value": "#EFEFEF",
+      "description": "卡片邊緣的淺灰色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.accent.gold": {
+      "type": "color",
+      "value": "#FAC408",
+      "description": "評分星號的金黃色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    },
+    "color.accent.brown": {
+      "type": "color",
+      "value": "#55290E",
+      "description": "優惠橫幅標題的深棕色；取自 Penpot 選取圖片，為點陣圖取樣近似值。"
+    }
+  },
+  "Layout": {
+    "dimension.0": {
+      "type": "dimension",
+      "value": "0",
+      "description": "共用基礎刻度 0px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.2": {
+      "type": "dimension",
+      "value": "2",
+      "description": "共用基礎刻度 2px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.4": {
+      "type": "dimension",
+      "value": "4",
+      "description": "共用基礎刻度 4px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.8": {
+      "type": "dimension",
+      "value": "8",
+      "description": "共用基礎刻度 8px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.12": {
+      "type": "dimension",
+      "value": "12",
+      "description": "共用基礎刻度 12px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.16": {
+      "type": "dimension",
+      "value": "16",
+      "description": "共用基礎刻度 16px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.20": {
+      "type": "dimension",
+      "value": "20",
+      "description": "共用基礎刻度 20px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.24": {
+      "type": "dimension",
+      "value": "24",
+      "description": "共用基礎刻度 24px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.28": {
+      "type": "dimension",
+      "value": "28",
+      "description": "共用基礎刻度 28px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.32": {
+      "type": "dimension",
+      "value": "32",
+      "description": "共用基礎刻度 32px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.36": {
+      "type": "dimension",
+      "value": "36",
+      "description": "共用基礎刻度 36px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.40": {
+      "type": "dimension",
+      "value": "40",
+      "description": "共用基礎刻度 40px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.44": {
+      "type": "dimension",
+      "value": "44",
+      "description": "共用基礎刻度 44px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.48": {
+      "type": "dimension",
+      "value": "48",
+      "description": "共用基礎刻度 48px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.52": {
+      "type": "dimension",
+      "value": "52",
+      "description": "共用基礎刻度 52px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.56": {
+      "type": "dimension",
+      "value": "56",
+      "description": "共用基礎刻度 56px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.60": {
+      "type": "dimension",
+      "value": "60",
+      "description": "共用基礎刻度 60px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.64": {
+      "type": "dimension",
+      "value": "64",
+      "description": "共用基礎刻度 64px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.68": {
+      "type": "dimension",
+      "value": "68",
+      "description": "共用基礎刻度 68px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.72": {
+      "type": "dimension",
+      "value": "72",
+      "description": "共用基礎刻度 72px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.76": {
+      "type": "dimension",
+      "value": "76",
+      "description": "共用基礎刻度 76px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.80": {
+      "type": "dimension",
+      "value": "80",
+      "description": "共用基礎刻度 80px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.84": {
+      "type": "dimension",
+      "value": "84",
+      "description": "共用基礎刻度 84px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.88": {
+      "type": "dimension",
+      "value": "88",
+      "description": "共用基礎刻度 88px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.92": {
+      "type": "dimension",
+      "value": "92",
+      "description": "共用基礎刻度 92px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.96": {
+      "type": "dimension",
+      "value": "96",
+      "description": "共用基礎刻度 96px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.100": {
+      "type": "dimension",
+      "value": "100",
+      "description": "共用基礎刻度 100px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.104": {
+      "type": "dimension",
+      "value": "104",
+      "description": "共用基礎刻度 104px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.108": {
+      "type": "dimension",
+      "value": "108",
+      "description": "共用基礎刻度 108px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.112": {
+      "type": "dimension",
+      "value": "112",
+      "description": "共用基礎刻度 112px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.116": {
+      "type": "dimension",
+      "value": "116",
+      "description": "共用基礎刻度 116px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.120": {
+      "type": "dimension",
+      "value": "120",
+      "description": "共用基礎刻度 120px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.124": {
+      "type": "dimension",
+      "value": "124",
+      "description": "共用基礎刻度 124px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.128": {
+      "type": "dimension",
+      "value": "128",
+      "description": "共用基礎刻度 128px；沿用使用者指定的 0、2 與 4 的倍數至 128。"
+    },
+    "dimension.hairline": {
+      "type": "dimension",
+      "value": "1",
+      "description": "建議值：細邊框與分隔線共用的 1px 基礎值。"
+    },
+    "spacing.0": {
+      "type": "spacing",
+      "value": "{dimension.0}",
+      "description": "0px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.2": {
+      "type": "spacing",
+      "value": "{dimension.2}",
+      "description": "2px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.4": {
+      "type": "spacing",
+      "value": "{dimension.4}",
+      "description": "4px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.8": {
+      "type": "spacing",
+      "value": "{dimension.8}",
+      "description": "8px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.12": {
+      "type": "spacing",
+      "value": "{dimension.12}",
+      "description": "12px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.16": {
+      "type": "spacing",
+      "value": "{dimension.16}",
+      "description": "16px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.20": {
+      "type": "spacing",
+      "value": "{dimension.20}",
+      "description": "20px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.24": {
+      "type": "spacing",
+      "value": "{dimension.24}",
+      "description": "24px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.28": {
+      "type": "spacing",
+      "value": "{dimension.28}",
+      "description": "28px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.32": {
+      "type": "spacing",
+      "value": "{dimension.32}",
+      "description": "32px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.36": {
+      "type": "spacing",
+      "value": "{dimension.36}",
+      "description": "36px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.40": {
+      "type": "spacing",
+      "value": "{dimension.40}",
+      "description": "40px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.44": {
+      "type": "spacing",
+      "value": "{dimension.44}",
+      "description": "44px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.48": {
+      "type": "spacing",
+      "value": "{dimension.48}",
+      "description": "48px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.52": {
+      "type": "spacing",
+      "value": "{dimension.52}",
+      "description": "52px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.56": {
+      "type": "spacing",
+      "value": "{dimension.56}",
+      "description": "56px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.60": {
+      "type": "spacing",
+      "value": "{dimension.60}",
+      "description": "60px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.64": {
+      "type": "spacing",
+      "value": "{dimension.64}",
+      "description": "64px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.68": {
+      "type": "spacing",
+      "value": "{dimension.68}",
+      "description": "68px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.72": {
+      "type": "spacing",
+      "value": "{dimension.72}",
+      "description": "72px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.76": {
+      "type": "spacing",
+      "value": "{dimension.76}",
+      "description": "76px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.80": {
+      "type": "spacing",
+      "value": "{dimension.80}",
+      "description": "80px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.84": {
+      "type": "spacing",
+      "value": "{dimension.84}",
+      "description": "84px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.88": {
+      "type": "spacing",
+      "value": "{dimension.88}",
+      "description": "88px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.92": {
+      "type": "spacing",
+      "value": "{dimension.92}",
+      "description": "92px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.96": {
+      "type": "spacing",
+      "value": "{dimension.96}",
+      "description": "96px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.100": {
+      "type": "spacing",
+      "value": "{dimension.100}",
+      "description": "100px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.104": {
+      "type": "spacing",
+      "value": "{dimension.104}",
+      "description": "104px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.108": {
+      "type": "spacing",
+      "value": "{dimension.108}",
+      "description": "108px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.112": {
+      "type": "spacing",
+      "value": "{dimension.112}",
+      "description": "112px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.116": {
+      "type": "spacing",
+      "value": "{dimension.116}",
+      "description": "116px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.120": {
+      "type": "spacing",
+      "value": "{dimension.120}",
+      "description": "120px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.124": {
+      "type": "spacing",
+      "value": "{dimension.124}",
+      "description": "124px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "spacing.128": {
+      "type": "spacing",
+      "value": "{dimension.128}",
+      "description": "128px 間距；引用 Dimensions 基礎值，套用於 gap、padding、margin。"
+    },
+    "radius.0": {
+      "type": "borderRadius",
+      "value": "{dimension.0}",
+      "description": "0px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.2": {
+      "type": "borderRadius",
+      "value": "{dimension.2}",
+      "description": "2px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.4": {
+      "type": "borderRadius",
+      "value": "{dimension.4}",
+      "description": "4px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.8": {
+      "type": "borderRadius",
+      "value": "{dimension.8}",
+      "description": "8px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.12": {
+      "type": "borderRadius",
+      "value": "{dimension.12}",
+      "description": "12px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.16": {
+      "type": "borderRadius",
+      "value": "{dimension.16}",
+      "description": "16px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.20": {
+      "type": "borderRadius",
+      "value": "{dimension.20}",
+      "description": "20px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.24": {
+      "type": "borderRadius",
+      "value": "{dimension.24}",
+      "description": "24px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.28": {
+      "type": "borderRadius",
+      "value": "{dimension.28}",
+      "description": "28px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.32": {
+      "type": "borderRadius",
+      "value": "{dimension.32}",
+      "description": "32px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.36": {
+      "type": "borderRadius",
+      "value": "{dimension.36}",
+      "description": "36px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.40": {
+      "type": "borderRadius",
+      "value": "{dimension.40}",
+      "description": "40px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.44": {
+      "type": "borderRadius",
+      "value": "{dimension.44}",
+      "description": "44px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.48": {
+      "type": "borderRadius",
+      "value": "{dimension.48}",
+      "description": "48px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.52": {
+      "type": "borderRadius",
+      "value": "{dimension.52}",
+      "description": "52px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.56": {
+      "type": "borderRadius",
+      "value": "{dimension.56}",
+      "description": "56px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.60": {
+      "type": "borderRadius",
+      "value": "{dimension.60}",
+      "description": "60px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.64": {
+      "type": "borderRadius",
+      "value": "{dimension.64}",
+      "description": "64px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.68": {
+      "type": "borderRadius",
+      "value": "{dimension.68}",
+      "description": "68px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.72": {
+      "type": "borderRadius",
+      "value": "{dimension.72}",
+      "description": "72px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.76": {
+      "type": "borderRadius",
+      "value": "{dimension.76}",
+      "description": "76px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.80": {
+      "type": "borderRadius",
+      "value": "{dimension.80}",
+      "description": "80px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.84": {
+      "type": "borderRadius",
+      "value": "{dimension.84}",
+      "description": "84px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.88": {
+      "type": "borderRadius",
+      "value": "{dimension.88}",
+      "description": "88px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.92": {
+      "type": "borderRadius",
+      "value": "{dimension.92}",
+      "description": "92px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.96": {
+      "type": "borderRadius",
+      "value": "{dimension.96}",
+      "description": "96px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.100": {
+      "type": "borderRadius",
+      "value": "{dimension.100}",
+      "description": "100px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.104": {
+      "type": "borderRadius",
+      "value": "{dimension.104}",
+      "description": "104px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.108": {
+      "type": "borderRadius",
+      "value": "{dimension.108}",
+      "description": "108px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.112": {
+      "type": "borderRadius",
+      "value": "{dimension.112}",
+      "description": "112px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.116": {
+      "type": "borderRadius",
+      "value": "{dimension.116}",
+      "description": "116px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.120": {
+      "type": "borderRadius",
+      "value": "{dimension.120}",
+      "description": "120px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.124": {
+      "type": "borderRadius",
+      "value": "{dimension.124}",
+      "description": "124px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "radius.128": {
+      "type": "borderRadius",
+      "value": "{dimension.128}",
+      "description": "128px 圓角；引用 Dimensions 基礎值，套用於 border radius。"
+    },
+    "spacing.page.horizontal": {
+      "type": "spacing",
+      "value": "{spacing.32}",
+      "description": "依圖面整理的建議值：桌面內容區左右留白，32px。"
+    },
+    "spacing.section.vertical": {
+      "type": "spacing",
+      "value": "{spacing.32}",
+      "description": "依圖面整理的建議值：主要區塊之間的垂直距離，32px。"
+    },
+    "spacing.section.heading": {
+      "type": "spacing",
+      "value": "{spacing.20}",
+      "description": "依圖面整理的建議值：區塊標題與內容的距離，20px。"
+    },
+    "spacing.grid.gap": {
+      "type": "spacing",
+      "value": "{spacing.16}",
+      "description": "依圖面整理的建議值：住宿與文章卡片的欄距，16px。"
+    },
+    "spacing.card.padding": {
+      "type": "spacing",
+      "value": "{spacing.20}",
+      "description": "依圖面整理的建議值：卡片文字區內距，20px。"
+    },
+    "spacing.button.horizontal": {
+      "type": "spacing",
+      "value": "{spacing.24}",
+      "description": "依圖面整理的建議值：主要按鈕水平內距，24px。"
+    },
+    "spacing.button.vertical": {
+      "type": "spacing",
+      "value": "{spacing.12}",
+      "description": "依圖面整理的建議值：主要按鈕垂直內距，12px。"
+    },
+    "spacing.inline": {
+      "type": "spacing",
+      "value": "{spacing.8}",
+      "description": "依圖面整理的建議值：圖示與文字距離，8px。"
+    },
+    "spacing.form.gap": {
+      "type": "spacing",
+      "value": "{spacing.16}",
+      "description": "依圖面整理的建議值：搜尋列欄位間距，16px。"
+    },
+    "spacing.category.gap": {
+      "type": "spacing",
+      "value": "{spacing.8}",
+      "description": "依圖面整理的建議值：分類入口間距，8px。"
+    },
+    "spacing.page.mobile": {
+      "type": "spacing",
+      "value": "{spacing.16}",
+      "description": "依圖面整理的建議值：延伸至手機版時的左右留白；圖面未提供手機版，16px。"
+    },
+    "radius.card": {
+      "type": "borderRadius",
+      "value": "{radius.16}",
+      "description": "依圖面整理的建議值：住宿與文章卡片使用 16px 圓角。"
+    },
+    "radius.banner": {
+      "type": "borderRadius",
+      "value": "{radius.24}",
+      "description": "依圖面整理的建議值：優惠與 AI 推薦橫幅使用 24px 圓角。"
+    },
+    "radius.button": {
+      "type": "borderRadius",
+      "value": "{radius.24}",
+      "description": "依圖面整理的建議值：高 48px 的膠囊按鈕使用 24px 圓角。"
+    },
+    "radius.search": {
+      "type": "borderRadius",
+      "value": "{radius.40}",
+      "description": "依圖面整理的建議值：高 80px 的搜尋列使用 40px 圓角。"
+    },
+    "radius.badge": {
+      "type": "borderRadius",
+      "value": "{radius.16}",
+      "description": "依圖面整理的建議值：卡片標籤使用 16px 圓角。"
+    },
+    "radius.category": {
+      "type": "borderRadius",
+      "value": "{radius.48}",
+      "description": "依圖面整理的建議值：96px 分類入口的圓形外框使用 48px 圓角。"
+    },
+    "radius.icon-button": {
+      "type": "borderRadius",
+      "value": "{radius.16}",
+      "description": "依圖面整理的建議值：32px 卡片箭頭按鈕使用 16px 圓角。"
+    },
+    "size.icon.sm": {
+      "type": "sizing",
+      "value": "{dimension.16}",
+      "description": "依 1024px 寬圖面整理的建議值：16px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.icon.md": {
+      "type": "sizing",
+      "value": "{dimension.24}",
+      "description": "依 1024px 寬圖面整理的建議值：24px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.icon.lg": {
+      "type": "sizing",
+      "value": "{dimension.32}",
+      "description": "依 1024px 寬圖面整理的建議值：32px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.icon.category": {
+      "type": "sizing",
+      "value": "{dimension.48}",
+      "description": "依 1024px 寬圖面整理的建議值：48px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.control.sm": {
+      "type": "sizing",
+      "value": "{dimension.32}",
+      "description": "依 1024px 寬圖面整理的建議值：32px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.control.md": {
+      "type": "sizing",
+      "value": "{dimension.40}",
+      "description": "依 1024px 寬圖面整理的建議值：40px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.control.lg": {
+      "type": "sizing",
+      "value": "{dimension.48}",
+      "description": "依 1024px 寬圖面整理的建議值：48px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.search.height": {
+      "type": "sizing",
+      "value": "{dimension.80}",
+      "description": "依 1024px 寬圖面整理的建議值：80px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.category": {
+      "type": "sizing",
+      "value": "{dimension.96}",
+      "description": "依 1024px 寬圖面整理的建議值：96px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.header.height": {
+      "type": "sizing",
+      "value": "{dimension.68}",
+      "description": "依 1024px 寬圖面整理的建議值：68px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.content.width": {
+      "type": "sizing",
+      "value": "960",
+      "description": "依 1024px 寬圖面整理的建議值：960px；用於寬、高或 min/max 尺寸。"
+    },
+    "size.canvas.width": {
+      "type": "sizing",
+      "value": "1024",
+      "description": "依 1024px 寬圖面整理的建議值：1024px；用於寬、高或 min/max 尺寸。"
+    },
+    "border.width.none": {
+      "type": "borderWidth",
+      "value": "{dimension.0}",
+      "description": "建議值：0px 描邊；none。"
+    },
+    "border.width.hairline": {
+      "type": "borderWidth",
+      "value": "{dimension.hairline}",
+      "description": "建議值：1px 描邊；hairline。"
+    },
+    "border.width.default": {
+      "type": "borderWidth",
+      "value": "{dimension.2}",
+      "description": "建議值：2px 描邊；default。"
+    },
+    "border.width.focus": {
+      "type": "borderWidth",
+      "value": "{dimension.4}",
+      "description": "建議值：4px 描邊；focus。"
+    }
+  },
+  "Typography": {
+    "font.family.body": {
+      "type": "fontFamilies",
+      "value": [
+        "Noto Sans TC"
+      ],
+      "description": "依使用者指定，旅遊網站所有介面與主視覺統一使用 Noto Sans TC；此字型已確認在目前 Penpot 可用。"
+    },
+    "font.family.display": {
+      "type": "fontFamilies",
+      "value": [
+        "Noto Sans TC"
+      ],
+      "description": "依使用者指定，旅遊網站所有介面與主視覺統一使用 Noto Sans TC；此字型已確認在目前 Penpot 可用。"
+    },
+    "font.size.12": {
+      "type": "fontSizes",
+      "value": "{dimension.12}",
+      "description": "依圖面文字層級整理的建議字級：12px。"
+    },
+    "font.size.14": {
+      "type": "fontSizes",
+      "value": "14",
+      "description": "依圖面文字層級整理的建議字級：14px。"
+    },
+    "font.size.16": {
+      "type": "fontSizes",
+      "value": "{dimension.16}",
+      "description": "依圖面文字層級整理的建議字級：16px。"
+    },
+    "font.size.18": {
+      "type": "fontSizes",
+      "value": "18",
+      "description": "依圖面文字層級整理的建議字級：18px。"
+    },
+    "font.size.20": {
+      "type": "fontSizes",
+      "value": "{dimension.20}",
+      "description": "依圖面文字層級整理的建議字級：20px。"
+    },
+    "font.size.24": {
+      "type": "fontSizes",
+      "value": "{dimension.24}",
+      "description": "依圖面文字層級整理的建議字級：24px。"
+    },
+    "font.size.28": {
+      "type": "fontSizes",
+      "value": "{dimension.28}",
+      "description": "依圖面文字層級整理的建議字級：28px。"
+    },
+    "font.size.32": {
+      "type": "fontSizes",
+      "value": "{dimension.32}",
+      "description": "依圖面文字層級整理的建議字級：32px。"
+    },
+    "font.size.48": {
+      "type": "fontSizes",
+      "value": "{dimension.48}",
+      "description": "依圖面文字層級整理的建議字級：48px。"
+    },
+    "font.size.56": {
+      "type": "fontSizes",
+      "value": "{dimension.56}",
+      "description": "依圖面文字層級整理的建議字級：56px。"
+    },
+    "font.weight.regular": {
+      "type": "fontWeights",
+      "value": "400",
+      "description": "建議字重：400；Noto Sans TC 已提供此字重。"
+    },
+    "font.weight.medium": {
+      "type": "fontWeights",
+      "value": "500",
+      "description": "建議字重：500；Noto Sans TC 已提供此字重。"
+    },
+    "font.weight.semibold": {
+      "type": "fontWeights",
+      "value": "600",
+      "description": "建議字重：600；Noto Sans TC 已提供此字重。"
+    },
+    "font.weight.bold": {
+      "type": "fontWeights",
+      "value": "700",
+      "description": "建議字重：700；Noto Sans TC 已提供此字重。"
+    },
+    "font.weight.extrabold": {
+      "type": "fontWeights",
+      "value": "800",
+      "description": "建議字重：800；Noto Sans TC 已提供此字重。"
+    },
+    "font.tracking.normal": {
+      "type": "letterSpacing",
+      "value": "{dimension.0}",
+      "description": "建議字距：0px；英文眉標使用 eyebrow，其餘文字以 normal 為主。"
+    },
+    "font.tracking.wide": {
+      "type": "letterSpacing",
+      "value": "{dimension.hairline}",
+      "description": "建議字距：1px；英文眉標使用 eyebrow，其餘文字以 normal 為主。"
+    },
+    "font.tracking.eyebrow": {
+      "type": "letterSpacing",
+      "value": "{dimension.2}",
+      "description": "建議字距：2px；英文眉標使用 eyebrow，其餘文字以 normal 為主。"
+    },
+    "text.case.default": {
+      "type": "textCase",
+      "value": "none",
+      "description": "建議設定：中文保留原文，英文優惠眉標使用大寫。"
+    },
+    "text.case.eyebrow": {
+      "type": "textCase",
+      "value": "uppercase",
+      "description": "建議設定：中文保留原文，英文優惠眉標使用大寫。"
+    },
+    "text.decoration.default": {
+      "type": "textDecoration",
+      "value": "none",
+      "description": "建議設定：一般文字不加裝飾，內文文字連結使用底線。"
+    },
+    "text.decoration.link": {
+      "type": "textDecoration",
+      "value": "underline",
+      "description": "建議設定：一般文字不加裝飾，內文文字連結使用底線。"
+    },
+    "typography.hero": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.display}"
+        ],
+        "fontSize": "{font.size.56}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": "{font.tracking.wide}",
+        "lineHeight": "{number.line-height.heading}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.section": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.28}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.heading}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.card.title": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.20}",
+        "fontWeight": "{font.weight.bold}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.heading}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.body": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.16}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.body}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.caption": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.14}",
+        "fontWeight": "{font.weight.regular}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.body}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.nav": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.14}",
+        "fontWeight": "{font.weight.medium}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.body}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.button": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.18}",
+        "fontWeight": "{font.weight.medium}",
+        "letterSpacing": "{font.tracking.normal}",
+        "lineHeight": "{number.line-height.heading}",
+        "textCase": "{text.case.default}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    },
+    "typography.eyebrow": {
+      "type": "typography",
+      "value": {
+        "fontFamily": [
+          "{font.family.body}"
+        ],
+        "fontSize": "{font.size.14}",
+        "fontWeight": "{font.weight.medium}",
+        "letterSpacing": "{font.tracking.eyebrow}",
+        "lineHeight": "{number.line-height.body}",
+        "textCase": "{text.case.eyebrow}",
+        "textDecoration": "{text.decoration.default}"
+      },
+      "description": "依圖片估算的建議文字樣式；字型、字級、字重、字距使用既有 tokens，非圖片原始樣式資料。"
+    }
+  },
+  "Effects": {
+    "opacity.transparent": {
+      "type": "opacity",
+      "value": "0",
+      "description": "建議透明度：0；用於隱藏、淡化、遮罩與停用狀態，不改動圖片原始透明度。"
+    },
+    "opacity.subtle": {
+      "type": "opacity",
+      "value": "0.08",
+      "description": "建議透明度：0.08；用於隱藏、淡化、遮罩與停用狀態，不改動圖片原始透明度。"
+    },
+    "opacity.overlay": {
+      "type": "opacity",
+      "value": "0.4",
+      "description": "建議透明度：0.4；用於隱藏、淡化、遮罩與停用狀態，不改動圖片原始透明度。"
+    },
+    "opacity.disabled": {
+      "type": "opacity",
+      "value": "0.5",
+      "description": "建議透明度：0.5；用於隱藏、淡化、遮罩與停用狀態，不改動圖片原始透明度。"
+    },
+    "opacity.opaque": {
+      "type": "opacity",
+      "value": "1",
+      "description": "建議透明度：1；用於隱藏、淡化、遮罩與停用狀態，不改動圖片原始透明度。"
+    },
+    "shadow.none": {
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "0",
+          "blur": "0",
+          "spread": "0",
+          "color": "rgba(0, 0, 0, 0)",
+          "inset": false
+        }
+      ],
+      "description": "依圖片卡片與浮動搜尋列建立的建議陰影；點陣圖無法回推精確陰影參數。"
+    },
+    "shadow.card": {
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "2",
+          "blur": "8",
+          "spread": "0",
+          "color": "rgba(0, 0, 0, 0.08)",
+          "inset": false
+        }
+      ],
+      "description": "依圖片卡片與浮動搜尋列建立的建議陰影；點陣圖無法回推精確陰影參數。"
+    },
+    "shadow.search": {
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "8",
+          "blur": "24",
+          "spread": "0",
+          "color": "rgba(18, 51, 32, 0.16)",
+          "inset": false
+        }
+      ],
+      "description": "依圖片卡片與浮動搜尋列建立的建議陰影；點陣圖無法回推精確陰影參數。"
+    },
+    "shadow.floating": {
+      "type": "shadow",
+      "value": [
+        {
+          "offsetX": "0",
+          "offsetY": "12",
+          "blur": "32",
+          "spread": "0",
+          "color": "rgba(18, 51, 32, 0.12)",
+          "inset": false
+        }
+      ],
+      "description": "依圖片卡片與浮動搜尋列建立的建議陰影；點陣圖無法回推精確陰影參數。"
+    }
+  },
+  "Utility": {
+    "number.line-height.heading": {
+      "type": "number",
+      "value": "1.25",
+      "description": "建議的無單位數值：標題行高倍率；值 1.25。"
+    },
+    "number.line-height.body": {
+      "type": "number",
+      "value": "1.5",
+      "description": "建議的無單位數值：介面內文行高倍率；值 1.5。"
+    },
+    "number.line-height.reading": {
+      "type": "number",
+      "value": "1.75",
+      "description": "建議的無單位數值：較長繁體中文段落的行高倍率；值 1.75。"
+    },
+    "number.grid.cards": {
+      "type": "number",
+      "value": "3",
+      "description": "建議的無單位數值：圖面桌面版住宿與文章卡片欄數；值 3。"
+    },
+    "number.grid.categories": {
+      "type": "number",
+      "value": "9",
+      "description": "建議的無單位數值：圖面分類入口數；值 9。"
+    },
+    "number.scale.step": {
+      "type": "number",
+      "value": "4",
+      "description": "建議的無單位數值：間距基礎級距；維持原先指定規則；值 4。"
+    },
+    "rotation.0": {
+      "type": "rotation",
+      "value": "0",
+      "description": "建議的圖示旋轉角度：0deg；原圖未旋轉的元件採 0。"
+    },
+    "rotation.90": {
+      "type": "rotation",
+      "value": "90",
+      "description": "建議的圖示旋轉角度：90deg；原圖未旋轉的元件採 0。"
+    },
+    "rotation.180": {
+      "type": "rotation",
+      "value": "180",
+      "description": "建議的圖示旋轉角度：180deg；原圖未旋轉的元件採 0。"
+    },
+    "rotation.270": {
+      "type": "rotation",
+      "value": "270",
+      "description": "建議的圖示旋轉角度：270deg；原圖未旋轉的元件採 0。"
+    }
+  }
+}

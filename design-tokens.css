@@ -1,0 +1,349 @@
+/* Travel design tokens synchronized with Penpot.
+   Color values are samples from the supplied raster image.
+   Layout, type, and effects are documented recommendations.
+   Spacing/radius share dimension values: 0, 2, 4, 8, ... 128px.
+   Font tokens name fonts; load their actual font files in your application. */
+:root {
+  /* Color */
+  --color-brand-primary: #165631;
+  --color-brand-deep: #123320;
+  --color-brand-highlight: #3F7632;
+  --color-brand-dark: #134F2D;
+  --color-background-white: #FFFFFF;
+  --color-background-soft: #F5F7F2;
+  --color-background-cream: #F9F6E5;
+  --color-background-sage: #DFECDB;
+  --color-background-olive: #E2E3BB;
+  --color-background-warm: #FEF7EF;
+  --color-text-primary: #000000;
+  --color-text-secondary: #4F4F4F;
+  --color-text-muted: #777777;
+  --color-border-subtle: #EFEFEF;
+  --color-accent-gold: #FAC408;
+  --color-accent-brown: #55290E;
+
+  /* Layout */
+  --dimension-0: 0px;
+  --dimension-2: 2px;
+  --dimension-4: 4px;
+  --dimension-8: 8px;
+  --dimension-12: 12px;
+  --dimension-16: 16px;
+  --dimension-20: 20px;
+  --dimension-24: 24px;
+  --dimension-28: 28px;
+  --dimension-32: 32px;
+  --dimension-36: 36px;
+  --dimension-40: 40px;
+  --dimension-44: 44px;
+  --dimension-48: 48px;
+  --dimension-52: 52px;
+  --dimension-56: 56px;
+  --dimension-60: 60px;
+  --dimension-64: 64px;
+  --dimension-68: 68px;
+  --dimension-72: 72px;
+  --dimension-76: 76px;
+  --dimension-80: 80px;
+  --dimension-84: 84px;
+  --dimension-88: 88px;
+  --dimension-92: 92px;
+  --dimension-96: 96px;
+  --dimension-100: 100px;
+  --dimension-104: 104px;
+  --dimension-108: 108px;
+  --dimension-112: 112px;
+  --dimension-116: 116px;
+  --dimension-120: 120px;
+  --dimension-124: 124px;
+  --dimension-128: 128px;
+  --dimension-hairline: 1px;
+  --spacing-0: var(--dimension-0);
+  --spacing-2: var(--dimension-2);
+  --spacing-4: var(--dimension-4);
+  --spacing-8: var(--dimension-8);
+  --spacing-12: var(--dimension-12);
+  --spacing-16: var(--dimension-16);
+  --spacing-20: var(--dimension-20);
+  --spacing-24: var(--dimension-24);
+  --spacing-28: var(--dimension-28);
+  --spacing-32: var(--dimension-32);
+  --spacing-36: var(--dimension-36);
+  --spacing-40: var(--dimension-40);
+  --spacing-44: var(--dimension-44);
+  --spacing-48: var(--dimension-48);
+  --spacing-52: var(--dimension-52);
+  --spacing-56: var(--dimension-56);
+  --spacing-60: var(--dimension-60);
+  --spacing-64: var(--dimension-64);
+  --spacing-68: var(--dimension-68);
+  --spacing-72: var(--dimension-72);
+  --spacing-76: var(--dimension-76);
+  --spacing-80: var(--dimension-80);
+  --spacing-84: var(--dimension-84);
+  --spacing-88: var(--dimension-88);
+  --spacing-92: var(--dimension-92);
+  --spacing-96: var(--dimension-96);
+  --spacing-100: var(--dimension-100);
+  --spacing-104: var(--dimension-104);
+  --spacing-108: var(--dimension-108);
+  --spacing-112: var(--dimension-112);
+  --spacing-116: var(--dimension-116);
+  --spacing-120: var(--dimension-120);
+  --spacing-124: var(--dimension-124);
+  --spacing-128: var(--dimension-128);
+  --radius-0: var(--dimension-0);
+  --radius-2: var(--dimension-2);
+  --radius-4: var(--dimension-4);
+  --radius-8: var(--dimension-8);
+  --radius-12: var(--dimension-12);
+  --radius-16: var(--dimension-16);
+  --radius-20: var(--dimension-20);
+  --radius-24: var(--dimension-24);
+  --radius-28: var(--dimension-28);
+  --radius-32: var(--dimension-32);
+  --radius-36: var(--dimension-36);
+  --radius-40: var(--dimension-40);
+  --radius-44: var(--dimension-44);
+  --radius-48: var(--dimension-48);
+  --radius-52: var(--dimension-52);
+  --radius-56: var(--dimension-56);
+  --radius-60: var(--dimension-60);
+  --radius-64: var(--dimension-64);
+  --radius-68: var(--dimension-68);
+  --radius-72: var(--dimension-72);
+  --radius-76: var(--dimension-76);
+  --radius-80: var(--dimension-80);
+  --radius-84: var(--dimension-84);
+  --radius-88: var(--dimension-88);
+  --radius-92: var(--dimension-92);
+  --radius-96: var(--dimension-96);
+  --radius-100: var(--dimension-100);
+  --radius-104: var(--dimension-104);
+  --radius-108: var(--dimension-108);
+  --radius-112: var(--dimension-112);
+  --radius-116: var(--dimension-116);
+  --radius-120: var(--dimension-120);
+  --radius-124: var(--dimension-124);
+  --radius-128: var(--dimension-128);
+  --spacing-page-horizontal: var(--spacing-32);
+  --spacing-section-vertical: var(--spacing-32);
+  --spacing-section-heading: var(--spacing-20);
+  --spacing-grid-gap: var(--spacing-16);
+  --spacing-card-padding: var(--spacing-20);
+  --spacing-button-horizontal: var(--spacing-24);
+  --spacing-button-vertical: var(--spacing-12);
+  --spacing-inline: var(--spacing-8);
+  --spacing-form-gap: var(--spacing-16);
+  --spacing-category-gap: var(--spacing-8);
+  --spacing-page-mobile: var(--spacing-16);
+  --radius-card: var(--radius-16);
+  --radius-banner: var(--radius-24);
+  --radius-button: var(--radius-24);
+  --radius-search: var(--radius-40);
+  --radius-badge: var(--radius-16);
+  --radius-category: var(--radius-48);
+  --radius-icon-button: var(--radius-16);
+  --size-icon-sm: var(--dimension-16);
+  --size-icon-md: var(--dimension-24);
+  --size-icon-lg: var(--dimension-32);
+  --size-icon-category: var(--dimension-48);
+  --size-control-sm: var(--dimension-32);
+  --size-control-md: var(--dimension-40);
+  --size-control-lg: var(--dimension-48);
+  --size-search-height: var(--dimension-80);
+  --size-category: var(--dimension-96);
+  --size-header-height: var(--dimension-68);
+  --size-content-width: 960px;
+  --size-canvas-width: 1024px;
+  --border-width-none: var(--dimension-0);
+  --border-width-hairline: var(--dimension-hairline);
+  --border-width-default: var(--dimension-2);
+  --border-width-focus: var(--dimension-4);
+
+  /* Typography */
+  --font-family-body: "Noto Sans TC", sans-serif;
+  --font-family-display: "Noto Sans TC", sans-serif;
+  --font-size-12: var(--dimension-12);
+  --font-size-14: 14px;
+  --font-size-16: var(--dimension-16);
+  --font-size-18: 18px;
+  --font-size-20: var(--dimension-20);
+  --font-size-24: var(--dimension-24);
+  --font-size-28: var(--dimension-28);
+  --font-size-32: var(--dimension-32);
+  --font-size-48: var(--dimension-48);
+  --font-size-56: var(--dimension-56);
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-tracking-normal: var(--dimension-0);
+  --font-tracking-wide: var(--dimension-hairline);
+  --font-tracking-eyebrow: var(--dimension-2);
+  --text-case-default: none;
+  --text-case-eyebrow: uppercase;
+  --text-decoration-default: none;
+  --text-decoration-link: underline;
+  --typography-hero-font-family: var(--font-family-display);
+  --typography-hero-font-size: var(--font-size-56);
+  --typography-hero-font-weight: var(--font-weight-regular);
+  --typography-hero-letter-spacing: var(--font-tracking-wide);
+  --typography-hero-line-height: var(--number-line-height-heading);
+  --typography-hero-text-transform: var(--text-case-default);
+  --typography-hero-text-decoration: var(--text-decoration-default);
+  --typography-section-font-family: var(--font-family-body);
+  --typography-section-font-size: var(--font-size-28);
+  --typography-section-font-weight: var(--font-weight-bold);
+  --typography-section-letter-spacing: var(--font-tracking-normal);
+  --typography-section-line-height: var(--number-line-height-heading);
+  --typography-section-text-transform: var(--text-case-default);
+  --typography-section-text-decoration: var(--text-decoration-default);
+  --typography-card-title-font-family: var(--font-family-body);
+  --typography-card-title-font-size: var(--font-size-20);
+  --typography-card-title-font-weight: var(--font-weight-bold);
+  --typography-card-title-letter-spacing: var(--font-tracking-normal);
+  --typography-card-title-line-height: var(--number-line-height-heading);
+  --typography-card-title-text-transform: var(--text-case-default);
+  --typography-card-title-text-decoration: var(--text-decoration-default);
+  --typography-body-font-family: var(--font-family-body);
+  --typography-body-font-size: var(--font-size-16);
+  --typography-body-font-weight: var(--font-weight-regular);
+  --typography-body-letter-spacing: var(--font-tracking-normal);
+  --typography-body-line-height: var(--number-line-height-body);
+  --typography-body-text-transform: var(--text-case-default);
+  --typography-body-text-decoration: var(--text-decoration-default);
+  --typography-caption-font-family: var(--font-family-body);
+  --typography-caption-font-size: var(--font-size-14);
+  --typography-caption-font-weight: var(--font-weight-regular);
+  --typography-caption-letter-spacing: var(--font-tracking-normal);
+  --typography-caption-line-height: var(--number-line-height-body);
+  --typography-caption-text-transform: var(--text-case-default);
+  --typography-caption-text-decoration: var(--text-decoration-default);
+  --typography-nav-font-family: var(--font-family-body);
+  --typography-nav-font-size: var(--font-size-14);
+  --typography-nav-font-weight: var(--font-weight-medium);
+  --typography-nav-letter-spacing: var(--font-tracking-normal);
+  --typography-nav-line-height: var(--number-line-height-body);
+  --typography-nav-text-transform: var(--text-case-default);
+  --typography-nav-text-decoration: var(--text-decoration-default);
+  --typography-button-font-family: var(--font-family-body);
+  --typography-button-font-size: var(--font-size-18);
+  --typography-button-font-weight: var(--font-weight-medium);
+  --typography-button-letter-spacing: var(--font-tracking-normal);
+  --typography-button-line-height: var(--number-line-height-heading);
+  --typography-button-text-transform: var(--text-case-default);
+  --typography-button-text-decoration: var(--text-decoration-default);
+  --typography-eyebrow-font-family: var(--font-family-body);
+  --typography-eyebrow-font-size: var(--font-size-14);
+  --typography-eyebrow-font-weight: var(--font-weight-medium);
+  --typography-eyebrow-letter-spacing: var(--font-tracking-eyebrow);
+  --typography-eyebrow-line-height: var(--number-line-height-body);
+  --typography-eyebrow-text-transform: var(--text-case-eyebrow);
+  --typography-eyebrow-text-decoration: var(--text-decoration-default);
+
+  /* Effects */
+  --opacity-transparent: 0;
+  --opacity-subtle: 0.08;
+  --opacity-overlay: 0.4;
+  --opacity-disabled: 0.5;
+  --opacity-opaque: 1;
+  --shadow-none: 0px 0px 0px 0px rgba(0, 0, 0, 0);
+  --shadow-card: 0px 2px 8px 0px rgba(0, 0, 0, 0.08);
+  --shadow-search: 0px 8px 24px 0px rgba(18, 51, 32, 0.16);
+  --shadow-floating: 0px 12px 32px 0px rgba(18, 51, 32, 0.12);
+
+  /* Utility */
+  --number-line-height-heading: 1.25;
+  --number-line-height-body: 1.5;
+  --number-line-height-reading: 1.75;
+  --number-grid-cards: 3;
+  --number-grid-categories: 9;
+  --number-scale-step: 4;
+  --rotation-0: 0deg;
+  --rotation-90: 90deg;
+  --rotation-180: 180deg;
+  --rotation-270: 270deg;
+}
+
+/* Composite typography helpers */
+.typography-hero {
+  font-family: var(--typography-hero-font-family);
+  font-size: var(--typography-hero-font-size);
+  font-weight: var(--typography-hero-font-weight);
+  letter-spacing: var(--typography-hero-letter-spacing);
+  line-height: var(--typography-hero-line-height);
+  text-transform: var(--typography-hero-text-transform);
+  text-decoration: var(--typography-hero-text-decoration);
+}
+
+.typography-section {
+  font-family: var(--typography-section-font-family);
+  font-size: var(--typography-section-font-size);
+  font-weight: var(--typography-section-font-weight);
+  letter-spacing: var(--typography-section-letter-spacing);
+  line-height: var(--typography-section-line-height);
+  text-transform: var(--typography-section-text-transform);
+  text-decoration: var(--typography-section-text-decoration);
+}
+
+.typography-card-title {
+  font-family: var(--typography-card-title-font-family);
+  font-size: var(--typography-card-title-font-size);
+  font-weight: var(--typography-card-title-font-weight);
+  letter-spacing: var(--typography-card-title-letter-spacing);
+  line-height: var(--typography-card-title-line-height);
+  text-transform: var(--typography-card-title-text-transform);
+  text-decoration: var(--typography-card-title-text-decoration);
+}
+
+.typography-body {
+  font-family: var(--typography-body-font-family);
+  font-size: var(--typography-body-font-size);
+  font-weight: var(--typography-body-font-weight);
+  letter-spacing: var(--typography-body-letter-spacing);
+  line-height: var(--typography-body-line-height);
+  text-transform: var(--typography-body-text-transform);
+  text-decoration: var(--typography-body-text-decoration);
+}
+
+.typography-caption {
+  font-family: var(--typography-caption-font-family);
+  font-size: var(--typography-caption-font-size);
+  font-weight: var(--typography-caption-font-weight);
+  letter-spacing: var(--typography-caption-letter-spacing);
+  line-height: var(--typography-caption-line-height);
+  text-transform: var(--typography-caption-text-transform);
+  text-decoration: var(--typography-caption-text-decoration);
+}
+
+.typography-nav {
+  font-family: var(--typography-nav-font-family);
+  font-size: var(--typography-nav-font-size);
+  font-weight: var(--typography-nav-font-weight);
+  letter-spacing: var(--typography-nav-letter-spacing);
+  line-height: var(--typography-nav-line-height);
+  text-transform: var(--typography-nav-text-transform);
+  text-decoration: var(--typography-nav-text-decoration);
+}
+
+.typography-button {
+  font-family: var(--typography-button-font-family);
+  font-size: var(--typography-button-font-size);
+  font-weight: var(--typography-button-font-weight);
+  letter-spacing: var(--typography-button-letter-spacing);
+  line-height: var(--typography-button-line-height);
+  text-transform: var(--typography-button-text-transform);
+  text-decoration: var(--typography-button-text-decoration);
+}
+
+.typography-eyebrow {
+  font-family: var(--typography-eyebrow-font-family);
+  font-size: var(--typography-eyebrow-font-size);
+  font-weight: var(--typography-eyebrow-font-weight);
+  letter-spacing: var(--typography-eyebrow-letter-spacing);
+  line-height: var(--typography-eyebrow-line-height);
+  text-transform: var(--typography-eyebrow-text-transform);
+  text-decoration: var(--typography-eyebrow-text-decoration);
+}
