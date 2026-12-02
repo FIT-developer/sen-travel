@@ -1,28 +1,7 @@
+// Landing-only search, theme filters, date controls, and recommendation content.
 (() => {
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
-
-  const mobileToggle = $(".mobile-menu-toggle");
-  const mobileMenu = $("#mobile-menu");
-  if (mobileToggle && mobileMenu) {
-    mobileToggle.addEventListener("click", () => {
-      const expanded = mobileToggle.getAttribute("aria-expanded") === "true";
-      mobileToggle.setAttribute("aria-expanded", String(!expanded));
-      mobileToggle.setAttribute("aria-label", expanded ? "開啟導覽選單" : "關閉導覽選單");
-      mobileMenu.hidden = expanded;
-      const use = $("use", mobileToggle);
-      if (use) use.setAttribute("href", expanded ? "#icon-menu" : "#icon-close");
-    });
-    $$("a", mobileMenu).forEach((link) => {
-      link.addEventListener("click", () => {
-        mobileToggle.setAttribute("aria-expanded", "false");
-        mobileToggle.setAttribute("aria-label", "開啟導覽選單");
-        mobileMenu.hidden = true;
-        const use = $("use", mobileToggle);
-        if (use) use.setAttribute("href", "#icon-menu");
-      });
-    });
-  }
 
   const destination = $("#destination");
   const searchForm = $("#stay-search");
@@ -81,31 +60,6 @@
   const syncDateField = () => dateField?.classList.toggle("has-value", Boolean(dateInput?.value));
   dateInput?.addEventListener("change", syncDateField);
   syncDateField();
-
-  const favoriteKey = "sen-travel-favorites";
-  let favorites = [];
-  try {
-    favorites = JSON.parse(localStorage.getItem(favoriteKey) || "[]");
-    if (!Array.isArray(favorites)) favorites = [];
-  } catch {
-    favorites = [];
-  }
-  const syncFavorite = (button) => {
-    const id = button.dataset.stayId;
-    const saved = favorites.includes(id);
-    button.setAttribute("aria-pressed", String(saved));
-    button.setAttribute("aria-label", `${saved ? "取消收藏" : "收藏"}${button.closest(".stay-card")?.querySelector("h3")?.textContent || "旅宿"}`);
-  };
-  $$(".favorite-button").forEach((button) => {
-    if (favorites.includes(button.dataset.stayId)) button.setAttribute("aria-pressed", "true");
-    syncFavorite(button);
-    button.addEventListener("click", () => {
-      const id = button.dataset.stayId;
-      favorites = favorites.includes(id) ? favorites.filter((item) => item !== id) : [...favorites, id];
-      try { localStorage.setItem(favoriteKey, JSON.stringify(favorites)); } catch { /* storage may be unavailable */ }
-      syncFavorite(button);
-    });
-  });
 
   const aiDialog = $("#ai-dialog");
   const aiOpen = $("#open-ai-dialog");
